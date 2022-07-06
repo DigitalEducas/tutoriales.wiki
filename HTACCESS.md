@@ -40,7 +40,7 @@ Agregar estás lineas, después de **DocumentRoot **/var/www/html:****
 
    AllowOverride All
 
-  Directory
+  <Directory>
 
 Reiniciamos Apache:
 
